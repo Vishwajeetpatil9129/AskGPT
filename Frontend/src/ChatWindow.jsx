@@ -73,7 +73,7 @@ function ChatWindow() {
     <div className="chatWindow">
       <div className="navbar">
         <span>
-          ChatGPT <i className="fa-solid fa-chevron-down"></i>
+          AskGPT <i className="fa-solid fa-chevron-down"></i>
         </span>
         <div className="userIconDiv">
           <SignedOut>
@@ -104,7 +104,7 @@ function ChatWindow() {
         </div>
       </div>
       <div className="info">
-        <p>ChatGPT can make mistakes. Check important info. See Cookie Preferences. </p>
+        <p>AskGPT can make mistakes. Check important info. See Cookie Preferences. </p>
       </div>
     </div>
   );

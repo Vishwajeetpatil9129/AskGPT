@@ -60,7 +60,7 @@ function Sidebar() {
     return (
         <section className="sidebar">
             <button onClick={createNewChat}>
-                <img src={logo} alt="gpt logo" className="logo" />
+                <img src={logo} alt="AskGPT logo" className="logo" />
                 <span><i className="fa-solid fa-pen-to-square"></i></span>
             </button>
 

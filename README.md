@@ -1,4 +1,4 @@
-# ChatGPT Clone
+# AskGPT
 
 A full-stack ChatGPT-style chat application. A React + Vite frontend talks to an
 Express + MongoDB backend, which proxies prompts to a GPT-4o model and persists
@@ -24,7 +24,7 @@ every conversation as a thread. Authentication is handled by Clerk.
 ## Project Structure
 
 ```
-ChatGPT-main/
+AskGPT/
 ├── Backend/
 │   ├── models/Thread.js      # Mongoose schema: thread + embedded messages
 │   ├── routes/chat.js        # /api routes for threads and chat
@@ -58,7 +58,7 @@ ChatGPT-main/
 
 ```bash
 git clone <repository-url>
-cd ChatGPT-main
+cd AskGPT
 
 cd Backend && npm install
 cd ../Frontend && npm install
